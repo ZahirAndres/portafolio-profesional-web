@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="auteur" content="Danesh Khodadad" />
-    <meta name="description" content="This is Danesh Khodadad's CV " />
+    <meta name="author" content="Zahir Andrés Rodríguez Mora" />
+    <meta name="description" content="Portafolio profesional de Zahir Andrés Rodríguez Mora — Desarrollador Full-Stack, Mobile e IoT. Especialista en TypeScript, Kotlin, Java, Flutter y más." />
+    <meta name="keywords" content="Zahir Rodríguez, desarrollador web, full-stack, TypeScript, Kotlin, Flutter, Java, IoT, México" />
 
     <link rel="icon" type="image/x-icon" href="./assets/img/favicon.png" />
     <!--==================== UNICONS ====================-->
@@ -27,14 +28,14 @@
     <!--==================== CSS ====================-->
     <link rel="stylesheet" href="./styles.css" />
 
-    <title>Danesh - Khodadad</title>
+    <title>Zahir Rodríguez — Full-Stack Developer</title>
   </head>
 
   <body id="body" class="dark-theme">
     <!--==================== HEADER ====================-->
     <header class="header" id="header">
       <nav class="nav container">
-        <a href="#" class="nav__logo"> Danesh </a>
+        <a href="#" class="nav__logo"> Zahir </a>
 
         <div class="nav__menu" id="nav-menu">
           <ul class="nav__list grid">
@@ -65,7 +66,7 @@
             </li>
             <li class="nav__item">
               <a href="#contact" class="nav__link">
-                <i class="uil uil-message nav__icon"></i> Contactme
+                <i class="uil uil-message nav__icon"></i> Contacto
               </a>
             </li>
           </ul>
@@ -90,26 +91,30 @@
           <div class="home__content grid">
             <div class="home__social">
               <a
-                href="https://www.linkedin.com/in/DaneshCode"
+                href="https://github.com/ZahirAndres"
                 target="_blank"
                 class="home_social-icon"
-              >
-                <i class="uil uil-linkedin-alt"></i>
-              </a>
-
-              <a
-                href="https://github.com/DaneshCode"
-                target="_blank"
-                class="home_social-icon"
+                aria-label="GitHub de Zahir"
               >
                 <i class="uil uil-github"></i>
               </a>
+
               <a
-                href="mailto:DaneshCode.Dev@gmail.com"
+                href="mailto:rodriguez.mora.zahir.15@gmail.com"
                 target="_blank"
                 class="home_social-icon"
+                aria-label="Email de Zahir"
               >
                 <i class="uil uil-envelope"></i>
+              </a>
+
+              <a
+                href="https://wa.me/524281061609"
+                target="_blank"
+                class="home_social-icon"
+                aria-label="WhatsApp de Zahir"
+              >
+                <i class="uil uil-whatsapp"></i>
               </a>
             </div>
             <div
@@ -153,21 +158,20 @@
               data-aos-offset="300"
               data-aos-duration="2500"
             >
-              <h1 class="home__title">Hi, I'm Danesh</h1>
+              <h1 class="home__title">Hola, soy Zahir</h1>
               <h3 class="home__subtitle" id="target">
-                <!-- Frontend developer -->
                 <a
                   href=""
                   class="typewrite"
                   data-period="2000"
-                  data-type='[ "Frontend Developer"]'
+                  data-type='[ "Full-Stack Developer", "Mobile Developer", "IoT Engineer", "Backend Developer"]'
                 >
                   <span class="wrap"></span>
                 </a>
               </h3>
-              <p class="home__description">Junior Developer.</p>
-              <a href="#contact" class="button button--flex">
-                Contact Me<i class="uil uil-message button__icon"></i>
+              <p class="home__description">Desarrollador versátil con pasión por construir soluciones reales.</p>
+              <a href="#contact" class="button button--flex" id="btn-contact-hero">
+                Contáctame <i class="uil uil-message button__icon"></i>
               </a>
             </div>
           </div>
@@ -189,12 +193,12 @@
         data-aos-offset="300"
         data-aos-duration="2500"
       >
-        <h2 class="section__title">About Me</h2>
-        <span class="section__subtitle">My intorduction</span>
+        <h2 class="section__title">Sobre Mí</h2>
+        <span class="section__subtitle">Mi introducción</span>
         <div class="about__container container grid">
           <img
             src="./assets/img/menWithPC.png"
-            alt="men-with-pc"
+            alt="Zahir desarrollando en su computadora"
             class="about__img"
             data-aos="fade-right"
             data-aos-offset="300"
@@ -208,41 +212,41 @@
               data-aos-duration="2500"
             >
               <span class="token keyword">const</span>
-              <span class="token class-name">Danesh</span> =
+              <span class="token class-name">Zahir</span> =
               <span class="token punctuation">{</span>
               <br />
-              <span class="token keyword">pronouns</span>:
-              <span class="token string">"He"</span>
-              <span class="token keyword">|</span>
-              <span class="token string">"Him"</span>,
+              <span class="token keyword">nombre</span>:
+              <span class="token string">"Zahir Andrés Rodríguez Mora"</span>,
               <br />
-              <span class="token keyword">age</span>:
-              <span class="token string">"20 years old"</span>,
+              <span class="token keyword">ubicación</span>:
+              <span class="token string">"Guanajuato, México"</span>,
               <br />
-              <span class="token keyword">city</span>:
-              <span class="token string">"Shiraz"</span>,
+              <span class="token keyword">especialidad</span>:
+              <span class="token string">"Full-Stack &amp; Mobile"</span>,
               <br />
-              <span class="token keyword">code</span>:
+              <span class="token keyword">lenguajes</span>:
               <span class="token punctuation">[</span>
-              <span class="token string">"Javascript"</span>,
-              <span class="token string">"React.js"</span>,
-              <span class="token string">"Html"</span>,
-              <span class="token string">"Css"</span>
+              <span class="token string">"TypeScript"</span>,
+              <span class="token string">"Java"</span>,
+              <span class="token string">"Kotlin"</span>,
+              <span class="token string">"Python"</span>,
+              <span class="token string">"C++"</span>
               <span class="token punctuation">]</span>,
               <br />
-              <span class="token keyword">askMeAbout</span>:
+              <span class="token keyword">frameworks</span>:
               <span class="token punctuation">[</span>
-              <span class="token string">"web dev"</span>,
-              <span class="token string">"Frontend"</span>
+              <span class="token string">"React"</span>,
+              <span class="token string">"Flutter"</span>,
+              <span class="token string">"Spring Boot"</span>,
+              <span class="token string">"Node.js"</span>
               <span class="token punctuation">]</span>,
               <br />
-              <span class="token keyword">currentFocus</span>:
-              <span class="token string">"Update my knowledge"</span>,
+              <span class="token keyword">enfoqueActual</span>:
+              <span class="token string">"Desarrollo multiplataforma e IoT"</span>,
               <br />
               <span class="token keyword">funFact</span>:
               <span class="token string"
-                >"There are two ways to write error-free programs; only the
-                third one works"</span
+                >"El mejor código es el que no necesitas escribir"</span
               >
               <br />
               <span class="token punctuation">}</span>;
@@ -250,26 +254,26 @@
 
             <div class="about__info">
               <div>
-                <span class="about__info-title"> 01+ </span>
+                <span class="about__info-title"> 50+ </span>
                 <span class="about__info-name">
-                  Years <br />
-                  experience
+                  Repositorios <br />
+                  en GitHub
                 </span>
               </div>
 
               <div>
-                <span class="about__info-title"> 10+ </span>
+                <span class="about__info-title"> 08+ </span>
                 <span class="about__info-name">
-                  Completed <br />
-                  projects
+                  Lenguajes <br />
+                  dominados
                 </span>
               </div>
 
               <div>
-                <span class="about__info-title"> 03+ </span>
+                <span class="about__info-title"> 04 </span>
                 <span class="about__info-name">
-                  Companies <br />
-                  worked
+                  Organizaciones <br />
+                  activas
                 </span>
               </div>
             </div>
@@ -279,8 +283,9 @@
                 download=""
                 href="./assets/PDF/Danesh's_Resume.pdf"
                 class="button button--flex"
+                id="btn-download-cv"
               >
-                Download CV <i class="uil uil-download-alt button__icon"></i>
+                Descargar CV <i class="uil uil-download-alt button__icon"></i>
               </a>
             </div>
           </div>
@@ -295,38 +300,48 @@
         data-aos-offset="300"
         data-aos-duration="2500"
       >
-        <h2 class="section__title">Skills</h2>
-        <span class="section__subtitle">My technical level</span>
+        <h2 class="section__title">Habilidades</h2>
+        <span class="section__subtitle">Mi nivel técnico</span>
 
         <div class="skills__container container grid">
           <div>
-            <!-- ------------- SKILL 1 ------------ -->
+            <!-- ------------- SKILL 1: Frontend/Web ------------ -->
             <div class="skills__content skills__open">
               <div class="skills__header">
                 <i class="uil uil-brackets-curly skills__icon"></i>
 
                 <div>
-                  <h1 class="skills__title">Frontend Developer</h1>
-                  <span class="skills__subtitle">More than 1 years</span>
+                  <h1 class="skills__title">Frontend & Web</h1>
+                  <span class="skills__subtitle">+2 años de experiencia</span>
                 </div>
                 <i class="uil uil-angle-down skills__arrow"></i>
               </div>
 
               <div class="skills__list grid">
-                <!-- <div class="skills__data">
-                                <div class="skills__title">
-                                    <h3 class="skills__name">HTML & Css</h3>
-                                    <span class="skills__number">90%</span>
-                                </div>
-                                <div class="skills__bar">
-                                    <span class="skills__percentage skills__html"></span>
-                                </div>
-                            </div> -->
+                <div class="skills__data">
+                  <div class="skills__title">
+                    <h3 class="skills__name">TypeScript / JavaScript</h3>
+                    <span class="skills__number">90%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <span class="skills__percentage skills__html" style="width: 90%"></span>
+                  </div>
+                </div>
 
                 <div class="skills__data">
                   <div class="skills__title">
-                    <h3 class="skills__name">HTML & Css</h3>
+                    <h3 class="skills__name">React / Angular</h3>
                     <span class="skills__number">80%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <span class="skills__percentage skills__react"></span>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__title">
+                    <h3 class="skills__name">HTML & CSS</h3>
+                    <span class="skills__number">85%</span>
                   </div>
                   <div class="skills__bar">
                     <span class="skills__percentage skills__css"></span>
@@ -335,35 +350,26 @@
 
                 <div class="skills__data">
                   <div class="skills__title">
-                    <h3 class="skills__name">JavaScript</h3>
-                    <span class="skills__number">60%</span>
+                    <h3 class="skills__name">Node.js</h3>
+                    <span class="skills__number">75%</span>
                   </div>
                   <div class="skills__bar">
                     <span class="skills__percentage skills__js"></span>
                   </div>
                 </div>
-
-                <div class="skills__data">
-                  <div class="skills__title">
-                    <h3 class="skills__name">React</h3>
-                    <span class="skills__number">70%</span>
-                  </div>
-                  <div class="skills__bar">
-                    <span class="skills__percentage skills__react"></span>
-                  </div>
-                </div>
               </div>
             </div>
           </div>
+
           <div>
-            <!-- ------------- SKILL 2 ------------ -->
+            <!-- ------------- SKILL 2: Backend / Mobile ------------ -->
             <div class="skills__content skills__close">
               <div class="skills__header">
-                <i class="uil uil-desktop skills__icon"></i>
+                <i class="uil uil-mobile-android skills__icon"></i>
 
                 <div>
-                  <h1 class="skills__title">Other</h1>
-                  <span class="skills__subtitle">More than 1 years</span>
+                  <h1 class="skills__title">Backend & Mobile</h1>
+                  <span class="skills__subtitle">+2 años de experiencia</span>
                 </div>
                 <i class="uil uil-angle-down skills__arrow"></i>
               </div>
@@ -371,8 +377,28 @@
               <div class="skills__list grid">
                 <div class="skills__data">
                   <div class="skills__title">
-                    <h3 class="skills__name">Git</h3>
-                    <span class="skills__number">50%</span>
+                    <h3 class="skills__name">Java / Spring Boot</h3>
+                    <span class="skills__number">80%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <span class="skills__percentage skills__react"></span>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__title">
+                    <h3 class="skills__name">Kotlin Multiplatform</h3>
+                    <span class="skills__number">78%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <span class="skills__percentage skills__css"></span>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__title">
+                    <h3 class="skills__name">Flutter / Dart</h3>
+                    <span class="skills__number">65%</span>
                   </div>
                   <div class="skills__bar">
                     <span class="skills__percentage skills__git"></span>
@@ -381,11 +407,66 @@
 
                 <div class="skills__data">
                   <div class="skills__title">
-                    <h3 class="skills__name">VsCode</h3>
+                    <h3 class="skills__name">Python</h3>
                     <span class="skills__number">70%</span>
                   </div>
                   <div class="skills__bar">
                     <span class="skills__percentage skills__vscode"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- ------------- SKILL 3: IoT & Tools ------------ -->
+            <div class="skills__content skills__close" style="margin-top:1rem;">
+              <div class="skills__header">
+                <i class="uil uil-processor skills__icon"></i>
+
+                <div>
+                  <h1 class="skills__title">IoT & Herramientas</h1>
+                  <span class="skills__subtitle">Sistemas embebidos & DevOps</span>
+                </div>
+                <i class="uil uil-angle-down skills__arrow"></i>
+              </div>
+
+              <div class="skills__list grid">
+                <div class="skills__data">
+                  <div class="skills__title">
+                    <h3 class="skills__name">C++ / Arduino</h3>
+                    <span class="skills__number">60%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <span class="skills__percentage skills__git"></span>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__title">
+                    <h3 class="skills__name">Git & GitHub</h3>
+                    <span class="skills__number">85%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <span class="skills__percentage skills__css"></span>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__title">
+                    <h3 class="skills__name">API REST</h3>
+                    <span class="skills__number">82%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <span class="skills__percentage skills__react"></span>
+                  </div>
+                </div>
+
+                <div class="skills__data">
+                  <div class="skills__title">
+                    <h3 class="skills__name">PHP / Laravel</h3>
+                    <span class="skills__number">65%</span>
+                  </div>
+                  <div class="skills__bar">
+                    <span class="skills__percentage skills__git"></span>
                   </div>
                 </div>
               </div>
@@ -401,23 +482,23 @@
         data-aos-offset="300"
         data-aos-duration="2500"
       >
-        <h2 class="section__title">Qualification</h2>
-        <span class="section__subtitle">My personal journey</span>
+        <h2 class="section__title">Trayectoria</h2>
+        <span class="section__subtitle">Mi camino profesional</span>
 
         <div class="qualification__container container">
           <div class="qualification__tabs">
-            <div class="qualification__button button--flex" id="education-btn">
+            <div class="qualification__button button--flex qualification__active" id="education-btn">
               <i class="uil uil-graduation-cap qualification__icon"></i>
-              Education
+              Educación
             </div>
 
             <div class="qualification__button button--flex" id="work-btn">
               <i class="uil uil-briefcase-alt qualification__icon"></i>
-              Work
+              Experiencia
             </div>
           </div>
           <div class="qualification__sections">
-            <!--==================== QUALIFICATION Content 1 ====================-->
+            <!--==================== QUALIFICATION Content 1: Educación ====================-->
             <div
               class="qualification__content qualification__active"
               data-content
@@ -426,11 +507,11 @@
               <!--==================== QUALIFICATION 1 ====================-->
               <div class="qualification__data">
                 <div>
-                  <h3 class="qualification__title">Computer Enginner</h3>
-                  <span class="qualification__subtitle">Zand - University</span>
+                  <h3 class="qualification__title">Ingeniería en Desarrollo de Software</h3>
+                  <span class="qualification__subtitle">Universidad — Guanajuato, México</span>
                   <div class="qualification__calender">
                     <i class="uil uil-calendar-alt"></i>
-                    2022 - Present
+                    2023 - Presente
                   </div>
                 </div>
                 <div>
@@ -449,31 +530,84 @@
                 </div>
 
                 <div>
-                  <h3 class="qualification__title">Math diploma</h3>
+                  <h3 class="qualification__title">Desarrollo Web Profesional</h3>
                   <span class="qualification__subtitle"
-                    >Allameh Helli - high school</span
+                    >Org. Desarrollo-Web-Profesional-zrodriguez</span
                   >
                   <div class="qualification__calender">
                     <i class="uil uil-calendar-alt"></i>
-                    2019 - 2022
+                    2023 - 2024
                   </div>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 3 ====================-->
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">Bachillerato</h3>
+                  <span class="qualification__subtitle">Preparatoria — Guanajuato, México</span>
+                  <div class="qualification__calender">
+                    <i class="uil uil-calendar-alt"></i>
+                    2020 - 2023
+                  </div>
+                </div>
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
                 </div>
               </div>
             </div>
 
-            <!--==================== QUALIFICATION Content 2 ====================-->
+            <!--==================== QUALIFICATION Content 2: Experiencia ====================-->
             <div class="qualification__content" data-content id="work">
               <!--==================== QUALIFICATION 1 ====================-->
               <div class="qualification__data">
                 <div>
-                  <h3 class="qualification__title">Frontend Developer</h3>
-                  <span class="qualification__subtitle">Self learning</span>
+                  <h3 class="qualification__title">Desarrollador Full-Stack</h3>
+                  <span class="qualification__subtitle">Becompliance — Empresa empresarial</span>
                   <div class="qualification__calender">
                     <i class="uil uil-calendar-alt"></i>
-                    2023 - Present
+                    2024 - Presente
                   </div>
                 </div>
 
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 2 ====================-->
+              <div class="qualification__data">
+                <div></div>
+
+                <div>
+                  <span class="qualification__rounder"></span>
+                  <span class="qualification__line"></span>
+                </div>
+
+                <div>
+                  <h3 class="qualification__title">Desarrollador Colaborador</h3>
+                  <span class="qualification__subtitle"
+                    >MirzaMorales / yueaguilar — Proyectos colaborativos</span
+                  >
+                  <div class="qualification__calender">
+                    <i class="uil uil-calendar-alt"></i>
+                    2023 - 2024
+                  </div>
+                </div>
+              </div>
+
+              <!--==================== QUALIFICATION 3 ====================-->
+              <div class="qualification__data">
+                <div>
+                  <h3 class="qualification__title">Proyectos Freelance</h3>
+                  <span class="qualification__subtitle">E-commerce, APIs REST y Apps móviles</span>
+                  <div class="qualification__calender">
+                    <i class="uil uil-calendar-alt"></i>
+                    2022 - Presente
+                  </div>
+                </div>
                 <div>
                   <span class="qualification__rounder"></span>
                   <span class="qualification__line"></span>
@@ -492,100 +626,194 @@
         data-aos-offset="300"
         data-aos-duration="2500"
       >
-        <h2 class="section__title">Services</h2>
-        <span class="section__subtitle">What i offer</span>
+        <h2 class="section__title">Servicios</h2>
+        <span class="section__subtitle">Lo que ofrezco</span>
 
         <div class="services__container container grid">
-          <!--==================== SERVICES 1 ====================-->
+          <!--==================== SERVICES 1: Full-Stack Web ====================-->
           <div class="services__content">
-            <i class="uil uil-arrow services__icon"></i>
+            <i class="uil uil-web-grid services__icon"></i>
 
             <h3 class="services__title">
-              Frontend <br />
-              Developer
+              Full-Stack <br />
+              Web Development
             </h3>
 
             <span
               class="button button--flex button--small button--link services__button"
+              id="service-btn-1"
             >
-              View more
+              Ver más
               <i class="uil uil-arrow-right button__icon"></i>
             </span>
 
             <div class="services__modal">
               <div class="services__modal-content">
                 <h4 class="services__modal-title">
-                  Frontend <br />
-                  Developer
+                  Full-Stack <br />
+                  Web Development
                 </h4>
 
                 <i class="uil uil-times services__modal-close"></i>
                 <ul class="services__modal-services grid">
                   <li class="services__modal-service">
                     <i class="uil uil-check-circle services__modal-icon"></i>
-                    <p>Develope the user interface</p>
+                    <p>Desarrollo de aplicaciones web con React y TypeScript</p>
                   </li>
 
                   <li class="services__modal-service">
                     <i class="uil uil-check-circle services__modal-icon"></i>
-                    <p>Have taste and creativity</p>
+                    <p>APIs REST con Node.js, Spring Boot o PHP Laravel</p>
                   </li>
 
                   <li class="services__modal-service">
                     <i class="uil uil-check-circle services__modal-icon"></i>
-                    <p>Develope a responsive web page</p>
+                    <p>Integración de bases de datos SQL y NoSQL</p>
+                  </li>
+
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Diseño responsivo y experiencia de usuario premium</p>
                   </li>
                 </ul>
               </div>
             </div>
           </div>
 
-          <!--==================== SERVICES 3 ====================-->
-          <!-- <div class="services__content">
-                    <i class="uil uil-pen services__icon"></i>
-                    <h3 class="services__title">
-                        Backend <br>
-                        Developer
-                    </h3>
+          <!--==================== SERVICES 2: Mobile Apps ====================-->
+          <div class="services__content">
+            <i class="uil uil-mobile-android services__icon"></i>
 
-                    <span class="button button--flex button--small button--link services__button">
-                        View more
-                        <i class="uil uil-arrow-right button__icon"></i>
-                    </span>
+            <h3 class="services__title">
+              Mobile App <br />
+              Development
+            </h3>
 
-                    <div class="services__modal">
-                        <div class="services__modal-content">
-                            <h4 class="services__modal-title">
-                                Backend <br>
-                                Developer
-                            </h4>
+            <span
+              class="button button--flex button--small button--link services__button"
+              id="service-btn-2"
+            >
+              Ver más
+              <i class="uil uil-arrow-right button__icon"></i>
+            </span>
 
-                            <i class="uil uil-times services__modal-close"></i>
-                            <ul class="services__modal-services grid">
-                                <li class="services__modal-service">
-                                    <i class="uil uil-check-circle services__modal-icon"></i>
-                                    <p>I develope the user interface</p>
-                                </li>
+            <div class="services__modal">
+              <div class="services__modal-content">
+                <h4 class="services__modal-title">
+                  Mobile App <br />
+                  Development
+                </h4>
 
-                                <li class="services__modal-service">
-                                    <i class="uil uil-check-circle services__modal-icon"></i>
-                                    <p>Web page development</p>
-                                </li>
+                <i class="uil uil-times services__modal-close"></i>
+                <ul class="services__modal-services grid">
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Apps multiplataforma con Flutter y Kotlin Multiplatform</p>
+                  </li>
 
-                                <li class="services__modal-service">
-                                    <i class="uil uil-check-circle services__modal-icon"></i>
-                                    <p>I develope the user interface</p>
-                                </li>
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Desarrollo nativo Android con Kotlin y Jetpack Compose</p>
+                  </li>
 
-                                <li class="services__modal-service">
-                                    <i class="uil uil-check-circle services__modal-icon"></i>
-                                    <p>I develope the user interface</p>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Integración con APIs REST y bases de datos Firebase</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
 
-                </div> -->
+          <!--==================== SERVICES 3: IoT ====================-->
+          <div class="services__content">
+            <i class="uil uil-processor services__icon"></i>
+
+            <h3 class="services__title">
+              IoT & Sistemas <br />
+              Embebidos
+            </h3>
+
+            <span
+              class="button button--flex button--small button--link services__button"
+              id="service-btn-3"
+            >
+              Ver más
+              <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+
+            <div class="services__modal">
+              <div class="services__modal-content">
+                <h4 class="services__modal-title">
+                  IoT & Sistemas <br />
+                  Embebidos
+                </h4>
+
+                <i class="uil uil-times services__modal-close"></i>
+                <ul class="services__modal-services grid">
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Programación de microcontroladores con C++ y Arduino</p>
+                  </li>
+
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Integración hardware-software con APIs REST</p>
+                  </li>
+
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Sistemas de monitoreo y control en tiempo real</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!--==================== SERVICES 4: API REST ====================-->
+          <div class="services__content">
+            <i class="uil uil-server-network services__icon"></i>
+
+            <h3 class="services__title">
+              API REST <br />
+              Development
+            </h3>
+
+            <span
+              class="button button--flex button--small button--link services__button"
+              id="service-btn-4"
+            >
+              Ver más
+              <i class="uil uil-arrow-right button__icon"></i>
+            </span>
+
+            <div class="services__modal">
+              <div class="services__modal-content">
+                <h4 class="services__modal-title">
+                  API REST <br />
+                  Development
+                </h4>
+
+                <i class="uil uil-times services__modal-close"></i>
+                <ul class="services__modal-services grid">
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Diseño y documentación de APIs escalables</p>
+                  </li>
+
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Autenticación JWT y seguridad de endpoints</p>
+                  </li>
+
+                  <li class="services__modal-service">
+                    <i class="uil uil-check-circle services__modal-icon"></i>
+                    <p>Integración con bases de datos relacionales y NoSQL</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -597,117 +825,102 @@
         data-aos-offset="300"
         data-aos-duration="2500"
       >
-        <h2 class="section__title">Portfolio</h2>
-        <span class="section__subtitle">Most recent work</span>
+        <h2 class="section__title">Portafolio</h2>
+        <span class="section__subtitle">Mis proyectos más recientes</span>
 
         <div class="portfolio__container container swiper-container">
           <div class="swiper-wrapper">
-            <!--==================== PORTFOLIO 1 ====================-->
+            <!--==================== PORTFOLIO 1: TraffiCandy ====================-->
             <div class="portfolio__content grid swiper-slide">
               <img
-                src="./assets/img/shirazsuf.JPG"
-                alt="shirazsuf"
+                src="./assets/img/portfolio_trafficandy.jpg"
+                alt="TraffiCandy — E-commerce de exportación de dulces"
                 class="portfolio__img"
               />
               <div class="portfolio__data">
-                <h3 class="portfolio__title">Shirazsuf.ir</h3>
+                <h3 class="portfolio__title">TraffiCandy</h3>
                 <p class="portfolio__description">
-                  Shiraz start up Factory, as the center of technology and
-                  innovation in the south of the country with a space of 10,000
-                  square meters in the center of Shiraz.
+                  Plataforma e-commerce para exportación de dulces a nivel mundial. Desarrollada con TypeScript y React, con gestión de inventario y carrito de compras.
                 </p>
                 <a
-                  href="https://shirazsuf.ir/#spaces"
+                  href="https://github.com/ZahirAndres"
+                  target="_blank"
                   class="button button--flex button--small portfolio__button"
                 >
-                  Demo
-                  <i class="uil uil-arrow-right button__icon"></i>
+                  GitHub
+                  <i class="uil uil-github button__icon"></i>
                 </a>
               </div>
             </div>
 
-            <!--==================== PORTFOLIO 2 ====================-->
+            <!--==================== PORTFOLIO 2: Finer Backend ====================-->
             <div class="portfolio__content grid swiper-slide">
               <img
-                src="./assets/img/chatmesenger.JPG"
-                alt="chat messenger"
+                src="./assets/img/portfolio_finer.jpg"
+                alt="Finer — Backend financiero empresarial"
                 class="portfolio__img"
               />
               <div class="portfolio__data">
-                <h3 class="portfolio__title">Chat messenger</h3>
+                <h3 class="portfolio__title">Finer Backend</h3>
                 <p class="portfolio__description">
-                  An online application that has features similar to WhatsApp.
-                  (Note: that Iranian users need a vpn to use)
+                  Backend empresarial para aplicación financiera desarrollado con Java y Spring Boot. Arquitectura robusta con 9 forks activos en la comunidad.
                 </p>
                 <a
-                  href="https://chat-messenger-nine.vercel.app/chats"
+                  href="https://github.com/ZahirAndres"
+                  target="_blank"
                   class="button button--flex button--small portfolio__button"
                 >
-                  Demo
-                  <i class="uil uil-arrow-right button__icon"></i>
+                  GitHub
+                  <i class="uil uil-github button__icon"></i>
                 </a>
               </div>
             </div>
 
-            <!--==================== PORTFOLIO 3 ====================-->
+            <!--==================== PORTFOLIO 3: IoT Asistencia ====================-->
             <div class="portfolio__content grid swiper-slide">
               <img
-                src="./assets/img/lussohomeSc.JPG"
-                alt="lussohom.com"
+                src="./assets/img/portfolio_iot.jpg"
+                alt="Asistencia IoT — Sistema de control de asistencia"
                 class="portfolio__img"
               />
               <div class="portfolio__data">
-                <h3 class="portfolio__title">Lussohome.com</h3>
+                <h3 class="portfolio__title">Asistencia IoT</h3>
                 <p class="portfolio__description">
-                  Losohome is a store for buying home appliances.
+                  Sistema de control de asistencia con hardware IoT (Arduino/C++) integrado con software. Incluye dashboard en tiempo real y reportes automáticos.
                 </p>
                 <a
-                  href="https://www.lussoohome.com/"
+                  href="https://github.com/ZahirAndres"
+                  target="_blank"
                   class="button button--flex button--small portfolio__button"
                 >
-                  Demo
-                  <i class="uil uil-arrow-right button__icon"></i>
+                  GitHub
+                  <i class="uil uil-github button__icon"></i>
                 </a>
               </div>
             </div>
 
-            <!--==================== PORTFOLIO 4 ====================-->
+            <!--==================== PORTFOLIO 4: Suite CompliManager ====================-->
             <div class="portfolio__content grid swiper-slide">
               <img
-                src="./assets/img/padamoSc.JPG"
-                alt="padamo.ir"
+                src="./assets/img/menWithPC.png"
+                alt="Suite CompliManager — Sistema de compliance empresarial"
                 class="portfolio__img"
               />
               <div class="portfolio__data">
-                <h3 class="portfolio__title">padamo.ir</h3>
+                <h3 class="portfolio__title">Suite CompliManager</h3>
                 <p class="portfolio__description">
-                  Padamo is a site for discussing religious issues.
+                  Sistema de gestión de cumplimiento empresarial desarrollado con PHP para Becompliance. Incluye canal de denuncias y módulos de reportería.
                 </p>
                 <a
-                  href="https://padamo.ir/"
+                  href="https://github.com/ZahirAndres"
+                  target="_blank"
                   class="button button--flex button--small portfolio__button"
                 >
-                  Demo
-                  <i class="uil uil-arrow-right button__icon"></i>
+                  GitHub
+                  <i class="uil uil-github button__icon"></i>
                 </a>
               </div>
             </div>
-
-            <!--==================== PORTFOLIO 3 ====================-->
-            <!-- <div class="portfolio__content grid swiper-slide">
-                        <img src="./assets/img/portfolio3.jpg" alt="" class="portfolio__img">
-                        <div class="portfolio__data">
-                            <h3 class="portfolio__title">Online store </h3>
-                            <p class="portfolio__description">
-                                Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga molestias nemo rem itaque,
-                                quod explicabo recusand
-                            </p>
-                            <a href="#" class="button button--flex button--small portfolio__button">
-                                Demo
-                                <i class="uil uil-arrow-right button__icon"></i>
-                            </a>
-                        </div>
-                    </div> -->
           </div>
           <!-- ---- add Arrows --- -->
           <div class="swiper-button-next">
@@ -731,20 +944,19 @@
         <div class="project__bg">
           <div class="project__container container grid">
             <div class="project__data">
-              <h2 class="project__title">You have a new project</h2>
+              <h2 class="project__title">¿Tienes un proyecto en mente?</h2>
               <p class="project__description">
-                Contact me now and get a 30% discount
+                Contáctame y construyamos algo increíble juntos
               </p>
-              <a href="#contact" class="button button--flex button-white">
-                Contact Me
+              <a href="#contact" class="button button--flex button-white" id="btn-project-contact">
+                Contáctame
                 <i class="uil uil-message project__icon button__icon"></i>
               </a>
             </div>
 
-            <!-- <img src="./assets/img/meremovebg.png" alt="" class="project__img"> -->
             <img
               src="./assets/img/contactMen.png"
-              alt=""
+              alt="Zahir listo para colaborar en tu proyecto"
               class="project__img"
             />
           </div>
@@ -759,16 +971,16 @@
         data-aos-offset="300"
         data-aos-duration="2500"
       >
-        <h2 class="section__title">Contact Me</h2>
-        <span class="section__subtitle">Get in touch</span>
+        <h2 class="section__title">Contáctame</h2>
+        <span class="section__subtitle">Hablemos</span>
 
         <div class="contact__container container grid">
           <div>
             <div class="contact__information">
               <i class="uil uil-phone contact__icon"></i>
               <div>
-                <h3 class="contact__title">Call Me</h3>
-                <span class="contact__subtitle">+98 901 062 9831</span>
+                <h3 class="contact__title">Llámame</h3>
+                <span class="contact__subtitle">+52 428 106 1609</span>
               </div>
             </div>
 
@@ -776,50 +988,59 @@
               <i class="uil uil-envelope contact__icon"></i>
               <div>
                 <h3 class="contact__title">Email</h3>
-                <span class="contact__subtitle">DaneshCode.Dev@gmail.com</span>
+                <span class="contact__subtitle">rodriguez.mora.zahir.15@gmail.com</span>
               </div>
             </div>
 
             <div class="contact__information">
               <i class="uil uil-map-marker contact__icon"></i>
               <div>
-                <h3 class="contact__title">Location</h3>
-                <span class="contact__subtitle">Iran - shiraz</span>
+                <h3 class="contact__title">Ubicación</h3>
+                <span class="contact__subtitle">Guanajuato, México</span>
+              </div>
+            </div>
+
+            <div class="contact__information">
+              <i class="uil uil-github contact__icon"></i>
+              <div>
+                <h3 class="contact__title">GitHub</h3>
+                <span class="contact__subtitle">@ZahirAndres</span>
               </div>
             </div>
           </div>
 
-          <form action="#" method="POST" class="contact__form grid">
+          <form action="#" method="POST" class="contact__form grid" id="contact-form">
             <div class="contact__inputs grid">
               <div class="contact__content">
-                <label for="" class="contact__label">Name</label>
-                <input type="text" class="contact__input" />
+                <label for="contact-name" class="contact__label">Nombre</label>
+                <input type="text" id="contact-name" name="name" class="contact__input" placeholder="Tu nombre" />
               </div>
 
               <div class="contact__content">
-                <label for="" class="contact__label">Email</label>
-                <input type="email" name="email" class="contact__input" />
+                <label for="contact-email" class="contact__label">Email</label>
+                <input type="email" id="contact-email" name="email" class="contact__input" placeholder="Tu email" />
               </div>
 
               <div class="contact__content">
-                <label for="" class="contact__label">Project</label>
-                <input type="text" class="contact__input" />
+                <label for="contact-project" class="contact__label">Proyecto</label>
+                <input type="text" id="contact-project" name="project" class="contact__input" placeholder="Tipo de proyecto" />
               </div>
 
               <div class="contact__content">
-                <label for="" class="contact__label">Message</label>
+                <label for="contact-message" class="contact__label">Mensaje</label>
                 <textarea
                   name="message"
-                  id=""
+                  id="contact-message"
                   cols="0"
                   rows="4"
                   class="contact__input"
+                  placeholder="Cuéntame sobre tu idea..."
                 ></textarea>
               </div>
 
               <div>
-                <button type="submit" class="button button--flex">
-                  Send Message
+                <button type="submit" class="button button--flex" id="btn-send-message">
+                  Enviar Mensaje
                   <i class="uil uil-message button__icon"></i>
                 </button>
               </div>
@@ -834,54 +1055,56 @@
       <div class="footer__bg">
         <div class="footer__container container grid">
           <div>
-            <h1 class="footer__title">Danesh</h1>
-            <span class="footer__subtitle">Frontend developer</span>
+            <h1 class="footer__title">Zahir</h1>
+            <span class="footer__subtitle">Full-Stack & Mobile Developer</span>
           </div>
 
           <ul class="footer__links">
             <li>
-              <a href="#services" class="footer__link">Services</a>
+              <a href="#services" class="footer__link">Servicios</a>
             </li>
             <li>
-              <a href="#portfolio" class="footer__link">Portfolio</a>
+              <a href="#portfolio" class="footer__link">Portafolio</a>
             </li>
             <li>
-              <a href="#contact" class="footer__link">contactme</a>
+              <a href="#contact" class="footer__link">Contacto</a>
             </li>
           </ul>
 
           <div class="footer__socials">
             <a
-              href="https://www.linkedin.com/in/DaneshCode"
+              href="https://github.com/ZahirAndres"
               target="_blank"
               class="footer__social"
-            >
-              <i class="uil uil-linkedin-alt"></i>
-            </a>
-
-            <a
-              href="https://github.com/DaneshCode"
-              target="_blank"
-              class="footer__social"
+              aria-label="GitHub"
             >
               <i class="uil uil-github"></i>
             </a>
+
             <a
-              href="mailto:DaneshCode.Dev@gmail.com"
+              href="mailto:rodriguez.mora.zahir.15@gmail.com"
               target="_blank"
               class="footer__social"
+              aria-label="Email"
             >
               <i class="uil uil-envelope"></i>
+            </a>
+
+            <a
+              href="https://wa.me/524281061609"
+              target="_blank"
+              class="footer__social"
+              aria-label="WhatsApp"
+            >
+              <i class="uil uil-whatsapp"></i>
             </a>
           </div>
         </div>
         <p class="footer__copy">
-          made with ❤️ by
-          <a href="https://daneshcode.github.io/cv-website/"
-            >Danesh <i class="uil uil-arrow-left"></i
-          ></a>
+          hecho con ❤️ por
+          <a href="https://github.com/ZahirAndres" target="_blank">Zahir Rodríguez</a>
         </p>
-        <p class="footer__copy">&#169; DaneshCode All right reserved</p>
+        <p class="footer__copy">&#169; 2025 Zahir Andrés Rodríguez Mora. Todos los derechos reservados</p>
       </div>
     </footer>
 
