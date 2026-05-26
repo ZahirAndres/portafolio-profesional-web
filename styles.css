@@ -645,6 +645,26 @@ textarea {
   color: var(--first-color);
 }
 
+/*========== Qualification tech tags ==========*/
+.qualification__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.qual__tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 500;
+  padding: 0.2rem 0.55rem;
+  border-radius: 2rem;
+  background: linear-gradient(135deg, hsla(232, 93%, 62%, 0.12), hsla(270, 80%, 60%, 0.12));
+  border: 1px solid hsla(232, 93%, 62%, 0.35);
+  color: var(--first-color);
+  white-space: nowrap;
+}
+
 /*==================== SERVICES ====================*/
 .services__container {
   gap: 1.5rem;
