@@ -106,6 +106,7 @@ Portfolio-Website/
 
 ## Evidencias
 > Capturas de pantalla del proyecto funcionando disponibles en el repositorio.
+<img width="1099" height="693" alt="image" src="https://github.com/user-attachments/assets/d867f9b8-59ce-4550-bd95-32905135ad17" />
 
 ---
 
